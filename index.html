@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>A-Frame Assignment - PS/CSC/22/0166</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+  </head>
+  <body>
+    <a-scene shadow="type: pcfsoft" background="color: #f7f3ec">
+
+      <a-assets>
+       
+        <a-mixin id="wood" material="color: #7a5a3a; roughness: 0.85"></a-mixin>
+    
+        
+        <a-mixin id="metal" material="color: #d9c9a4; metalness: 0.6; roughness: 0.25"></a-mixin>
+    
+        
+        <a-mixin id="plastic" material="color:#d4d4d4; roughness: 0.5; metalness: 0"></a-mixin>
+    
+        
+        <a-mixin id="wall-color" material="color: #e5d9c5; roughness: 1"></a-mixin>
+    
+       
+        <a-mixin id="seat" material="color: #8b5a2b; roughness:0.9"></a-mixin>
+      </a-assets>
+    
+      
+      <a-sky color="#f1e3d1"></a-sky>
+    
+     
+      <a-circle rotation="-90 0 0" radius="20" color="#c7b39a" shadow="receive: true"></a-circle>
+    
+      
+      <a-cylinder theta-length="60" theta-start="140" radius="9" height="6"
+          side="double" open-ended="true" mixin="wall-color"></a-cylinder>
+    
+      <a-cylinder theta-length="60" theta-start="-20" radius="9" height="6"
+          side="double" open-ended="true" mixin="wall-color"></a-cylinder>
+    
+      
+      <a-entity light="type: directional; castShadow: true; intensity: 0.7; color: #ffd5a8"
+                position="-4 6 5"></a-entity>
+    
+      <a-light type="ambient" color="#fff7ea" intensity="0.45"></a-light>
+    
+      <a-light type="point" color="#ffe6c4" intensity="0.6" distance="6"
+                position="0 2 -1.5"></a-light>
+    
+    
+    
+      <a-entity id="tableCluster" position="0 0 -3">
+    
+        <a-circle rotation="-90 0 0" radius="1.8" color="#f2ece4" position="0 0.01 0"></a-circle>
+    
+        <a-cylinder position="0 0.75 0" radius="1" height="0.06"
+                    color="#efe7db"></a-cylinder>
+    
+        <a-cone position="-0.4 0.375 -0.4" radius-bottom="0.02"
+                radius-top="0.06" height="0.75" mixin="wood"></a-cone>
+    
+        <a-cone position="0.4 0.375 -0.4" radius-bottom="0.02"
+                radius-top="0.06" height="0.75" mixin="wood"></a-cone>
+    
+        <a-cone position="-0.4 0.375 0.4" radius-bottom="0.02"
+                radius-top="0.06" height="0.75" mixin="wood"></a-cone>
+    
+        <a-cone position="0.4 0.375 0.4" radius-bottom="0.02"
+                radius-top="0.06" height="0.75" mixin="wood"></a-cone>
+    
+    
+        
+        <a-entity position="-0.3 0.775 0.2">
+          <a-cylinder radius="0.07" height="0.18" color="#0a7035"></a-cylinder>
+          <a-cylinder radius="0.072" height="0.02" mixin="metal"></a-cylinder>
+        </a-entity>
+    
+        
+        <a-entity position="0 0.775 -0.2">
+          <a-cylinder radius="0.065" height="0.16" color="#faf7f2"></a-cylinder>
+          <a-torus radius="0.065" radius-tubular="0.002" color="#d8c7a2"></a-torus>
+        </a-entity>
+    
+        
+        <a-entity position="0.4 0.775 0.1">
+          <a-cylinder radius="0.05" height="0.12" color="#8c6a54"></a-cylinder>
+        </a-entity>
+    
+        
+        <a-entity position="0.2 0.775 0.4">
+          <a-cylinder radius="0.05" height="0.12" color="#e6d7c7"></a-cylinder>
+        </a-entity>
+    
+      </a-entity>
+    
+      
+           <a-entity position="-1.5 0 -3" rotation="0 10 0">
+            <a-box position="0 0.3 0" depth="0.5" height="0.05" width="0.5" color="#A0522D"></a-box>
+            <a-box position="-0.22 0.6 0" depth="0.5" height="0.6" width="0.05" color="#A0522D"></a-box>
+            <a-cylinder position="-0.2 0.15 -0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+            <a-cylinder position="0.2 0.15 -0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+            <a-cylinder position="-0.2 0.15 0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+            <a-cylinder position="0.2 0.15 0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+          </a-entity>
+          
+         
+          <a-entity position="1.5 0 -3.5" rotation="0 170 0">
+            <a-box position="0 0.3 0" depth="0.5" height="0.05" width="0.5" color="#A0522D"></a-box>
+            <a-box position="-0.22 0.6 0" depth="0.5" height="0.6" width="0.05" color="#A0522D"></a-box>
+            <a-cylinder position="-0.2 0.15 -0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+            <a-cylinder position="0.2 0.15 -0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+            <a-cylinder position="-0.2 0.15 0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+            <a-cylinder position="0.2 0.15 0.2" radius="0.03" height="0.3" color="#5D4037"></a-cylinder>
+          </a-entity>
+</a-entity>
+
+      </a-entity>
+    
+    </a-scene>
+    
+  </body>
+</html>
